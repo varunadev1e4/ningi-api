@@ -100,7 +100,7 @@ router.post('/register', authLimiter, async (req, res) => {
     if (profileError) throw profileError
 
     // Send verification email (non-blocking)
-    sendVerificationEmail(email, verificationToken).catch(console.error)
+    //sendVerificationEmail(email, verificationToken).catch(console.error)
 
     const accessToken = generateAccessToken(authUser.id)
     const refreshToken = await generateRefreshToken(authUser.id)
